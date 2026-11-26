@@ -8,13 +8,13 @@
 
 ## Sobre mim
 
-Tenho experiência em Front-End, com foco em Angular.
+Experiência em desenvolvimento Front-End, com foco em Angular, JavaScript, HTML e CSS.
 
-Ao longo da minha trajetória, conheci o UX/UI Design e me apaixonei pela criação de experiências digitais centradas nas pessoas.
+Conhecimentos em desenvolvimento Back-End com Python e Node.js, além de UX/UI Design, com foco em criação de interfaces, prototipação, usabilidade e acessibilidade.
 
-Atualmente curso Full Stack Designer pela EBAC e participo de programas de capacitação em Front-End, Back-End e Design.
+Interesse em desenvolver aplicações funcionais e intuitivas, unindo tecnologia, design e experiência do usuário.
 
-Busco unir desenvolvimento e design para criar soluções funcionais, acessíveis e intuitivas.
+Em constante aprendizado, buscando aprimorar conhecimentos técnicos e explorar novas soluções para o desenvolvimento de produtos digitais.
 
 ---
 
